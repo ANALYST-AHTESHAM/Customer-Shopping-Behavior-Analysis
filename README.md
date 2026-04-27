@@ -83,8 +83,7 @@ They aim to identify key factors influencing customer decisions such as:
 ---
 
 ## 📸 Dashboard Preview
-_Add screenshots of your Power BI dashboard here_
-
+Demo :- ![Add text](https://github.com/ANALYST-AHTESHAM/Customer-Shopping-Behavior-Analysis/blob/main/Customer%20Behavior%20DashBoard.png)
 ---
 
 ## 📁 Repository Includes
